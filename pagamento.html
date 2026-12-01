@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pagamento | Neko T-shirts</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="checkout.css">
+<script src="accounts.js" defer></script><script src="catalog.js" defer></script><script src="checkout.js" defer></script></head>
+<body class="checkout-page" data-step="payment">
+<header class="checkout-head"><div class="checkout-wrap"><a class="brand" href="index.html">NEKO<span>✦</span><small>T-SHIRTS</small></a><a class="return-link" href="index.html#sacola">Voltar à sacola</a></div></header>
+<main class="checkout-wrap">
+<div class="checkout-heading"><p class="eyebrow">FINALIZAR PEDIDO</p><nav class="steps" aria-label="Etapas do checkout"><a href="endereco.html">1. Endereço</a><span aria-current="step">2. Pagamento</span></nav></div>
+<p class="demo-note">Modo demonstração · Use dados fictícios. A confirmação não gera cobrança nem envio.</p>
+<div class="checkout-layout" id="checkout-layout"><section class="checkout-panel" id="checkout-panel">
+<h1>Como quer pagar?</h1>
+<p class="intro">Escolha a forma de pagamento e confira o total antes de confirmar.</p>
+<p class="size-tip">Última conferida antes de fechar! Como a Neko é 100% online, vale comparar as medidas com uma camiseta sua. Acertar agora evita a espera de uma troca.</p>
+<div class="delivery-card"><div><strong>Entrega</strong><p id="destination"></p></div><a class="return-link" href="endereco.html">Editar endereço</a></div>
+<form id="coupon-form" class="coupon"><label for="coupon">Cupom de desconto</label>
+<div><input id="coupon" maxlength="30" placeholder="Código do cupom"><button class="secondary" type="submit">Aplicar</button><button class="secondary" type="button" id="clear-coupon" hidden>Remover</button></div>
+<p id="coupon-feedback" role="status"></p><small>Teste PRIMEIRACOMPRA (10%) ou NEKORETRO (5%). Um cupom por pedido. Para o desconto de primeira compra, <a href="conta.html?voltar=pagamento">entre na conta de teste</a>.</small></form>
+<form id="payment-form" class="checkout-form">
+<fieldset><legend>Forma de pagamento</legend>
+<label class="choice"><input type="radio" name="payment" value="Pix" checked><span><strong>Pix</strong><small>Pagamento simulado à vista</small></span></label>
+<label class="choice"><input type="radio" name="payment" value="Cartão de crédito"><span><strong>Cartão de crédito</strong><small>Use o cartão de teste</small></span></label>
+<label class="choice"><input type="radio" name="payment" value="Cartão de débito"><span><strong>Cartão de débito</strong><small>Use o cartão de teste</small></span></label>
+</fieldset>
+<fieldset id="card-fields" hidden disabled><legend>Dados do cartão de teste</legend>
+<p>Digite apenas os valores fictícios abaixo ou use o preenchimento automático. Os campos ficam nesta página.</p>
+<div class="fields">
+<label class="wide">Nome do titular<input id="card-holder" placeholder="NEKO TESTE" maxlength="24" autocomplete="off" required></label>
+<label class="wide">Número do cartão<input id="card-number" placeholder="0000 0000 0000 0000" maxlength="19" inputmode="numeric" autocomplete="off" required></label>
+<label>Validade<input id="card-expiry" placeholder="12/99" maxlength="5" inputmode="numeric" autocomplete="off" required></label>
+<label>Código de segurança (CVV)<input id="card-cvv" placeholder="000" maxlength="3" inputmode="numeric" autocomplete="off" required></label>
+</div><button class="secondary example" id="fill-card" type="button">Preencher cartão de teste</button></fieldset>
+<p id="payment-feedback" role="status"></p>
+<button class="cta checkout-cta" type="submit">Confirmar pedido de teste</button></form></section>
+<aside class="order-summary" aria-labelledby="summary-title"><h2 id="summary-title">Resumo do pedido</h2><ul id="summary-items"></ul>
+<dl><div><dt>Subtotal</dt><dd id="summary-subtotal"></dd></div><div><dt>Frete simulado</dt><dd id="summary-shipping"></dd></div>
+<div id="discount-row" hidden><dt>Desconto</dt><dd id="summary-discount"></dd></div>
+<div class="grand-total"><dt>Total</dt><dd id="summary-total" aria-live="polite"></dd></div></dl></aside></div>
+<section id="checkout-result" class="checkout-panel result" hidden tabindex="-1"></section>
+</main><footer class="checkout-footer"><div class="checkout-wrap">Neko T-shirts · Projeto de portfólio <a href="index.html#suporte">Dúvidas e trocas</a></div></footer>
+</body></html>

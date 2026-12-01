@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Neko T-shirts. Camisetas autorais, nostalgia de desenho animado e streetwear. Loja demonstrativa de portfólio.">
+<title>Neko T-shirts — Camisetas autorais</title><link rel="stylesheet" href="style.css"><script src="accounts.js" defer></script><script src="catalog.js" defer></script><script src="shop.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#catalogo">Ir para o catálogo</a>
+<div class="ribbon">LOJA CONCEITO · VENDAS EXCLUSIVAMENTE ONLINE</div>
+<header class="top"><a class="brand" href="#">NEKO<span>✦</span><small>T-SHIRTS</small></a>
+<nav aria-label="Principal"><a href="#catalogo" data-line="Todas">Camisetas</a><a href="#catalogo" data-line="Retrô">Sessão Retrô</a><a href="#catalogo" data-line="Streetwear">Streetwear</a><a href="#suporte">Suporte</a><a href="conta.html" id="account-link">Entrar</a></nav>
+<button id="open-bag" class="bag-button">Sacola <span id="bag-count">0</span></button></header>
+<main>
+<section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow"><span>✦</span> COLEÇÃO SESSÃO RETRÔ</p><h1 id="hero-title">De volta<br>ao <em>canal.</em></h1><p>Camisetas autorais inspiradas nas manhãs de desenho animado e no streetwear de hoje.</p><a class="cta" href="#catalogo" data-line="Retrô">Explorar coleção</a></div><img src="assets/campanha.webp" alt="Dois modelos com camisetas Neko em um estúdio violeta" fetchpriority="high"></section>
+<section class="catalog wrap" id="catalogo"><div class="section-head"><div><p class="eyebrow">A LOJA NEKO</p><h2>Escolha sua tee.</h2></div><p id="result-count" aria-live="polite"></p></div>
+<div class="filters"><div class="tabs" aria-label="Coleção"><button data-line="Todas" aria-pressed="true">Todas</button><button data-line="Retrô" aria-pressed="false">Sessão Retrô</button><button data-line="Streetwear" aria-pressed="false">Streetwear</button></div>
+<div class="controls"><label>Busca<input id="search" type="search" placeholder="Buscar camiseta"></label><label>Tamanho<select id="size"><option value="">Todos</option><option>P</option><option>M</option><option>G</option><option>GG</option></select></label><label>Modelagem<select id="fit"><option value="">Todas</option><option>Clássica</option><option>Oversized</option></select></label><label>Ordenar<select id="sort"><option value="">Destaques</option><option value="asc">Menor preço</option><option value="desc">Maior preço</option></select></label></div></div>
+<div class="grid" id="products"></div></section>
+<section class="support" id="suporte"><div class="wrap support-layout"><div><p class="eyebrow">SUPORTE</p><h2>Dúvidas e trocas</h2><p>Trocas online costumam levar um pouco mais que a entrega inicial. Agradecemos a paciência enquanto conferimos o motivo da troca e aguardamos o retorno da camiseta para enviar a nova peça. Tenha em mãos o número do pedido e o tamanho desejado.</p><address>(19) 0000-0000<br>suporte@nekotshirts.example</address><small>Contatos fictícios para demonstração.</small></div><div class="questions"><details><summary>Como escolho meu tamanho?</summary><p>Abra a ficha da camiseta, consulte o guia e compare as medidas com uma peça sua estendida sobre uma superfície plana.</p></details><details><summary>Como solicito uma troca?</summary><p>Em uma loja ativa, o suporte recebe o número do pedido, a peça e o tamanho desejado. Nesta demonstração, o processo é ilustrativo.</p></details><details><summary>Posso comprar nesta loja?</summary><p>Você pode percorrer o checkout de teste e gerar um pedido de demonstração. A loja é um projeto de portfólio, sem cobrança ou envio.</p></details></div></div></section>
+</main>
+<footer><div class="wrap footer"><a class="brand" href="#">NEKO<span>✦</span><small>T-SHIRTS</small></a><p>Projeto de portfólio · Loja fictícia</p><div><a href="#suporte">Dúvidas e trocas</a><br>(19) 0000-0000<br>suporte@nekotshirts.example</div></div></footer>
+<dialog class="welcome" id="welcome" aria-labelledby="welcome-title">
+<button class="close" type="button" id="dismiss-welcome" aria-label="Fechar aviso"><span aria-hidden="true">×</span></button>
+<p class="eyebrow">PRIMEIRA COMPRA · 10% OFF</p>
+<h2 id="welcome-title">Boas-vindas à Neko!</h2>
+<p>Que bom ter você aqui! Use o cupom <strong>PRIMEIRACOMPRA</strong> no pagamento do seu primeiro pedido de teste e ganhe 10% de desconto nas camisetas.</p>
+<a class="cta" id="welcome-link" href="#catalogo">Ver camisetas</a>
+</dialog>
+<dialog id="product-dialog" aria-labelledby="product-title"></dialog>
+<dialog id="bag-dialog" aria-labelledby="bag-title"></dialog>
+<div class="sr-only" id="status" role="status"></div>
+</body>
+</html>

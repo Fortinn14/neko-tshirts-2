@@ -1,0 +1,86 @@
+.account-wrap { max-width: 680px; margin-block: 2rem; }
+.account-panel { margin-top: 1.4rem; }
+.account-panel h1 { margin-bottom: 1rem; }
+.account-panel h2 { font-size: 1.5rem; margin-block: 1.3rem .5rem; }
+.account-panel form { display: grid; margin-bottom: 1rem; }
+.account-panel form[hidden], .account-panel [hidden], #account-tabs[hidden] { display: none; }
+.account-panel .measure .fields { padding-bottom: .75rem; }
+#account-feedback { margin-top: .8rem; }
+
+/* The two account modes share a baseline and have independent hit areas. */
+.account-switch {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+  max-width: 25rem;
+  margin: 1.15rem auto 0;
+  border-bottom: 1px solid #e4dce9;
+}
+.account-switch button {
+  min-height: 3rem;
+  padding: .55rem .75rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: .5rem .5rem 0 0;
+  background: transparent;
+  color: #51465d;
+  font-weight: 750;
+}
+.account-switch button:hover { background: #f6f0fc; }
+.account-switch [aria-pressed="true"] {
+  border-bottom-color: #6b32be;
+  background: #f3eafa;
+  color: #421b79;
+}
+
+.social-demo {
+  max-width: 25rem;
+  margin: 1.6rem auto 0;
+  padding-top: .85rem;
+  border-top: 1px solid var(--line);
+}
+.social-demo h2 { margin: .35rem 0 .3rem; }
+.social-demo p { margin: 0 0 .9rem; color: var(--muted); }
+.social-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .5rem;
+}
+.social-button {
+  --provider-mark: #ffffff;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) 2rem;
+  align-items: center;
+  width: 100%;
+  height: 3.25rem;
+  padding: 0 .65rem;
+  border: 1px solid #3c3348;
+  border-radius: 999px;
+  background: #292231;
+  color: #fff;
+  text-align: center;
+  font-size: clamp(.85rem, 3.8vw, 1rem);
+  font-weight: 750;
+}
+.social-button .provider-icon {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--provider-mark);
+  color: #fff;
+}
+.social-button svg { display: block; width: 1.15rem; height: 1.15rem; }
+.social-button[data-provider="Facebook"] {
+  --provider-mark: #0866ff;
+  background: #20283d;
+  border-color: #394866;
+}
+.social-button[data-provider="Apple"] {
+  --provider-mark: #3b3941;
+  background: #242328;
+  border-color: #403e46;
+}
+.social-button:hover { filter: brightness(1.2); }
